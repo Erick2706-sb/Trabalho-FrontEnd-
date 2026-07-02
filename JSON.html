@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>JSON</title>
+        <script>
+            var var_meu_obj = { nome: "marcelo", sobre_nome: "Fey", dat_ansc: "12/12/9999" };
+            var var_str_serializado = JSON.stringify(var_meu_obj);
+
+            console.log( 'var_meu_obj = ', var_meu_obj )
+            console.log( '' )
+            console.log( 'var_str_serializado = ', var_str_serializado )
+
+            var var_meu_obj2 = JSON.parse(var_str_serializado);
+            
+            console.log( '' )
+            console.log( 'var_meu_obj2 = ', var_meu_obj2 )
+
+        </script>
+        
+    </head>
+    <body>
+        
+    </body>
+</html>

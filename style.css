@@ -1,0 +1,479 @@
+#div_sub_tit {
+            font-size: 16px;
+            margin-left: 2px;
+        }
+
+        #div_bt_novo {
+            background-image: url(img/add.png);
+            width: 22px;
+            height: 22px;
+            background-size: 18px;
+            margin-left: 255px;
+            cursor: pointer;
+            position: relative;
+            background-position: center;
+            background-repeat: no-repeat;
+            transition: 0.15s;
+            margin-top: -24px;
+        }
+
+        #div_bt_novo:hover {
+            background-size: 22px;
+        }
+
+        #div_lista {
+            margin-top: 8px;
+            border-radius: 6px;
+            border: solid #ddd 1px;
+            min-height: 30px;
+            width: 280px;
+            padding: 8px;
+        }
+
+        #div_lista .item:not(:first-child) {
+            width: 92%;
+            border-top: 1px solid #ddd;
+            margin-top: 8px;
+        }
+
+        #div_lista>div {
+            padding: 8px 10px;
+        }
+
+        #div_lista>div:hover {
+            background-color: #58ccf337;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #div_lista .item .nome {
+            width: 94%;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        #div_lista .item .valor {
+            float: right;
+            font-size: 15px;
+            color: #555;
+        }
+
+        #div_lista .item .estoque {
+            width: 94%;
+            font-size: 14px;
+            color: #555;
+        }
+
+        #div_form_pro {
+            background-color: #0606064f;
+            width: 100%;
+            height: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: none;
+        }
+
+        #div_form_pro_cento {
+            border-radius: 8px;
+            border: solid #ddd 1px;
+            width: 300px;
+            height: 300px;
+            padding: 20px;
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            background-color: #fdfdfd;
+        }
+
+        #div_form_pro_cento #div_titulo {
+            position: relative;
+            font-size: 20px;
+            font-style: italic;
+            color: #555;
+            text-align: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        #div_form_pro_cento div {
+            width: 100%;
+            height: 42px;
+        }
+
+        #div_form_pro_cento div div {
+            text-align: right;
+            padding-right: 8px;
+            position: absolute;
+            font-size: 15px;
+            font-style: italic;
+            width: 70px;
+            margin-top: 7px;
+        }
+
+        #div_form_pro_cento div input {
+            position: absolute;
+            margin-left: 80px;
+            width: 190px;
+            font-size: 15px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        #div_form_pro_cento #div_valor {
+            width: 120px;
+            float: left;
+        }
+
+        #div_form_pro_cento #div_valor input {
+            width: 55px;
+        }
+
+        #div_form_pro_cento #div_estoque {
+            width: 140px;
+            float: right;
+        }
+
+        #div_form_pro_cento #div_estoque input {
+            width: 60px;
+        }
+
+        #div_form_pro_cento #div_descricao {
+            width: 100%;
+            clear: both;
+        }
+
+        #div_form_pro_cento #div_descricao input {
+            width: 190px;
+        }
+
+        #div_form_pro_cento #div_peso {
+            width: 120px;
+            float: left;
+        }
+
+        #div_form_pro_cento #div_peso input {
+            width: 40px;
+        }
+
+        #div_form_pro_cento #div_garantia {
+            width: 140px;
+            float: right;
+        }
+
+        #div_form_pro_cento #div_garantia input {
+            width: 60px;
+        }
+
+        #div_form_pro_cento #div_bt_cancelar {
+            background-image: url(img/voltar.png);
+        }
+
+        #div_form_pro_cento #div_bt_salvar {
+            background-image: url(img/salvar.png);
+            margin-left: 250px;
+        }
+
+        #div_form_pro_cento #div_bt_excluir {
+            background-image: url(img/excluir.png);
+            margin-left: 125px;
+        }
+
+        #div_form_pro_cento .div_bt {
+            bottom: 20px;
+            float: left;
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-size: 20px;
+            cursor: pointer;
+            background-position: center;
+            background-repeat: no-repeat;
+            transition: 0.15s;
+        }
+
+        #div_form_pro_cento .div_bt:hover {
+            background-size: 24px;
+        }
+
+        #div_lista .item .bt_comprar {
+            float: right;
+            cursor: pointer;
+            font-size: 16px;
+            margin-right: 8px;
+            transition: 0.15s;
+        }
+
+        #div_lista .item .bt_comprar:hover {
+            transform: scale(1.2);
+        }
+
+        #div_carrinho {
+            font-size: 14px;
+            margin-top: 4px;
+            color: #333;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        #div_carrinho:hover {
+            text-decoration: underline;
+        }
+
+        #div_form_compra {
+            background-color: #0606064f;
+            width: 100%;
+            height: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: none;
+        }
+
+        #div_form_compra_centro {
+            border-radius: 8px;
+            border: solid #ddd 1px;
+            width: 300px;
+            height: 320px;
+            padding: 20px;
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            background-color: #fdfdfd;
+        }
+
+        #div_form_compra_centro #div_titulo_compra {
+            position: relative;
+            font-size: 20px;
+            font-style: italic;
+            color: #555;
+            text-align: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        #div_form_compra_centro div {
+            width: 100%;
+            height: 42px;
+        }
+
+        #div_form_compra_centro div div {
+            text-align: right;
+            padding-right: 8px;
+            position: absolute;
+            font-size: 15px;
+            font-style: italic;
+            width: 70px;
+            margin-top: 7px;
+        }
+
+        #div_form_compra_centro div input {
+            position: absolute;
+            margin-left: 80px;
+            width: 190px;
+            font-size: 15px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        #div_form_compra_centro #div_valor_compra {
+            width: 120px;
+            float: left;
+        }
+
+        #div_form_compra_centro #div_valor_compra input {
+            width: 55px;
+        }
+
+        #div_form_compra_centro #div_estoque_compra {
+            width: 140px;
+            float: right;
+        }
+
+        #div_form_compra_centro #div_estoque_compra input {
+            width: 60px;
+        }
+
+        /* ===== NOVO: linha "Descrição" (largura total) ===== */
+        #div_form_compra_centro #div_descricao_compra {
+            width: 100%;
+            clear: both;
+        }
+
+        #div_form_compra_centro #div_descricao_compra input {
+            width: 190px;
+        }
+
+        #div_form_compra_centro #div_peso_compra {
+            width: 120px;
+            float: left;
+        }
+
+        #div_form_compra_centro #div_peso_compra input {
+            width: 40px;
+        }
+
+        #div_form_compra_centro #div_garantia_compra {
+            width: 140px;
+            float: right;
+        }
+
+        #div_form_compra_centro #div_garantia_compra input {
+            width: 60px;
+        }
+
+        #div_form_compra_centro #div_quantidade_compra {
+            clear: both;
+        }
+
+        #div_form_compra_centro #div_quantidade_compra input {
+            width: 60px;
+        }
+
+        #div_form_compra_centro #div_bt_cancelar_compra {
+            background-image: url(img/voltar.png);
+        }
+
+        #div_form_compra_centro #div_bt_add_carrinho {
+            background-image: url(img/salvar.png);
+            margin-left: 250px;
+        }
+
+        #div_form_compra_centro .div_bt {
+            bottom: 20px;
+            float: left;
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-size: 20px;
+            cursor: pointer;
+            background-position: center;
+            background-repeat: no-repeat;
+            transition: 0.15s;
+        }
+
+        #div_form_compra_centro .div_bt:hover {
+            background-size: 24px;
+        }
+
+
+#div_sub_tit_carrinho {
+    font-size: 16px;
+    margin-left: 2px;
+}
+
+#link_voltar_produtos {
+    display: inline-block;
+    margin: 6px 0 10px 2px;
+    font-size: 14px;
+    color: #2266cc;
+    text-decoration: none;
+}
+
+#link_voltar_produtos:hover {
+    text-decoration: underline;
+}
+
+#div_lista_carrinho {
+    margin-top: 8px;
+    border-radius: 6px;
+    border: solid #ddd 1px;
+    min-height: 30px;
+    width: 280px;
+    padding: 8px;
+}
+
+#div_lista_carrinho .item_carrinho {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 10px;
+}
+
+#div_lista_carrinho .item_carrinho:not(:first-child) {
+    border-top: 1px solid #ddd;
+    margin-top: 8px;
+}
+
+#div_lista_carrinho .item_carrinho .linha_topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#div_lista_carrinho .item_carrinho .nome {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+#div_lista_carrinho .item_carrinho .bt_remover {
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.15s;
+}
+
+#div_lista_carrinho .item_carrinho .bt_remover:hover {
+    transform: scale(1.2);
+}
+
+#div_lista_carrinho .item_carrinho .valor {
+    font-size: 14px;
+    color: #555;
+    margin-top: 2px;
+}
+
+#div_lista_carrinho .item_carrinho .linha_qtd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+#div_lista_carrinho .item_carrinho .inp_qtd_carrinho {
+    width: 50px;
+    margin-left: 6px;
+    padding: 3px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#div_lista_carrinho .item_carrinho .subtotal {
+    color: #257105;
+    font-weight: bold;
+}
+
+#div_lista_carrinho .carrinho_vazio {
+    color: #888;
+    font-style: italic;
+    text-align: center;
+    padding: 12px;
+}
+
+#div_total_carrinho {
+    margin-top: 14px;
+    margin-left: 2px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+
+
+#div_form_pro_cento #div_msg_erro {
+    display: none;              
+    position: absolute;
+    bottom: 52px;              
+    left: 20px;
+    right: 20px;
+    height: auto;              
+    background-color: #fdecea;
+    border: 1px solid #e57373;
+    border-radius: 4px;
+    color: #b71c1c;
+    font-size: 13px;
+    font-style: normal;
+    padding: 6px 10px;
+    text-align: center;
+}
