@@ -1,3 +1,10 @@
+if (
+    sessionStorage.getItem("logado") !== "true" &&
+    localStorage.getItem("logado") !== "true"
+) {
+    window.location.href = "login.html";
+}
+
 // Variáveis GLOBAIS
 var $div_bt_novo;
 var $div_lista;
@@ -431,6 +438,11 @@ function clic_para_bt()
         , 1000
     )
     $imp_item.val(''); // SETAR
-    ler_itens();
-    
+    ler_itens();   
+}
+
+function sair() {
+    sessionStorage.removeItem("logado");
+    localStorage.removeItem("logado");
+    window.location.href = "login.html";
 }
