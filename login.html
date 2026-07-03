@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tela de Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div id="login">
+
+    <h2>Login</h2>
+
+    <input type="text" id="usuario" placeholder="Usuário"><br><br>
+
+    <input type="password" id="senha" placeholder="Senha"><br><br>
+
+    <label>
+        <input type="checkbox" id="lembrar">
+        Permanecer conectado
+    </label>
+
+    <br><br>
+
+    <button onclick="entrar()">Entrar</button>
+
+</div>
+
+<script>
+function entrar() {
+
+    var usuario = document.getElementById("usuario").value;
+    var senha = document.getElementById("senha").value;
+
+    if (usuario === "admin" && senha === "123") {
+
+        // Sempre cria uma sessão
+        sessionStorage.setItem("logado", "true");
+
+        // Só salva permanentemente se marcar a opção
+        if (document.getElementById("lembrar").checked) {
+            localStorage.setItem("logado", "true");
+        } else {
+            localStorage.removeItem("logado");
+        }
+
+        window.location.href = "ex.html"; // ou CadastroProdutos.html
+
+    } else {
+
+        alert("Usuário ou senha incorretos.");
+
+    }
+}
+
+if(localStorage.getItem("logado") === "true"){
+    window.location.href = "ex.html";
+}
+</script>
+
+</body>
+</html>

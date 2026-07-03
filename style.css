@@ -477,3 +477,18 @@
     padding: 6px 10px;
     text-align: center;
 }
+
+#cabecalho{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#cabecalho h2{
+    margin: 0;
+}
+
+#bt_sair{
+    padding: 4px 10px;
+    cursor: pointer;
+}
