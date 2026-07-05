@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Tela de Login</title>
     <link rel="stylesheet" href="login.css">
+    <script src="login.js"></script>
 </head>
 <body>
 
@@ -25,38 +26,6 @@
     <button onclick="entrar()">Entrar</button>
 
 </div>
-
-<script>
-function entrar() {
-
-    var usuario = document.getElementById("usuario").value;
-    var senha = document.getElementById("senha").value;
-
-    if (usuario === "admin" && senha === "123") {
-
-        // Sempre cria uma sessão
-        sessionStorage.setItem("logado", "true");
-
-        // Só salva permanentemente se marcar a opção
-        if (document.getElementById("lembrar").checked) {
-            localStorage.setItem("logado", "true");
-        } else {
-            localStorage.removeItem("logado");
-        }
-
-        window.location.href = "ex.html"; // ou CadastroProdutos.html
-
-    } else {
-
-        alert("Usuário ou senha incorretos.");
-
-    }
-}
-
-if(localStorage.getItem("logado") === "true"){
-    window.location.href = "ex.html";
-}
-</script>
 
 </body>
 </html>

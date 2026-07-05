@@ -1,31 +1,33 @@
-window.onload = function () {
-
-    if (localStorage.getItem("logado") === "true") {
-        window.location.href = "home.html";
-    }
-
-};
-
-document.getElementById("loginForm").addEventListener("submit", function(e){
-
-    e.preventDefault();
+function entrar() {
 
     const usuario = document.getElementById("usuario").value;
     const senha = document.getElementById("senha").value;
-    const lembrar = document.getElementById("lembrar").checked;
 
-    if(usuario === "admin" && senha === "123"){
+    if (usuario === "admin" && senha === "123") {
 
-        if(lembrar){
+        // Sempre cria uma sessão
+        sessionStorage.setItem("logado", "true");
+
+        // Salva permanentemente apenas se marcar a opção
+        if (document.getElementById("lembrar").checked) {
             localStorage.setItem("logado", "true");
+        } else {
+            localStorage.removeItem("logado");
         }
 
-        window.location.href = "home.html";
+        window.location.href = "ex.html";
 
-    }else{
+    } else {
 
-        alert("Usuário ou senha inválidos.");
+        alert("Usuário ou senha incorretos.");
 
     }
+}
 
-});
+// Verifica se o usuário já está logado
+if (
+    sessionStorage.getItem("logado") === "true" ||
+    localStorage.getItem("logado") === "true"
+) {
+    window.location.href = "ex.html";
+}
